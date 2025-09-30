@@ -1,0 +1,38 @@
+@font-face {
+    font-family: f1;
+    src: url(./MemorialLane-z8XVX.ttf);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#main{
+    height: 100%;
+    width: 100%;
+    background-image: url(./bgimage.jpg);
+    background-size: cover;
+    background-position: bottom;
+    padding: 50px;
+}
+#main h1{
+    font-family: f1;
+    color: white;
+    font-size: 90px;
+    font-weight: 100;
+}
+#main button{
+    background: transparent;
+    color: white;
+    padding: 10px 20px;
+    margin: 20px 10px;
+    cursor: pointer;
+    border: 3px solid white;
+    font-weight: 900;
+    font-family: sans-serif;
+    border-radius: 40px;
+}
